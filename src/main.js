@@ -175,8 +175,8 @@ document.addEventListener("keydown", (event) => {
 async function startViewer() {
   try {
     viewer = await mount(stage, {
-      glbUrl: "/models/bruce.glb",
-      mappingUrl: "/materials/mh_materials.json",
+      glbUrl: `${import.meta.env.BASE_URL}models/bruce.glb`,
+      mappingUrl: `${import.meta.env.BASE_URL}materials/mh_materials.json`,
       characterId: "bruce",
       autoRotate: false,
       interactive: false,
