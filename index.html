@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#2b2e35" />
+    <title>Character Viewer</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main id="stage" class="stage">
+      <div class="loading" id="loading">
+        <div class="loader"></div>
+        <p>Loading...</p>
+      </div>
+    </main>
+
+    <button
+      class="menu-button"
+      id="menuButton"
+      aria-label="Open menu"
+      aria-expanded="false"
+    >
+      <span class="menu-icon"><span></span><span></span><span></span></span>
+    </button>
+
+    <aside class="control-panel" id="controlPanel" aria-label="Menu">
+      <section class="control-section">
+        <h3>Head</h3>
+
+        <div
+          class="joystick"
+          id="joystick"
+          tabindex="0"
+          aria-label="Head control. Drag, or use the arrow keys."
+        >
+          <div class="joystick-knob"></div>
+        </div>
+
+        <p class="joystick-hint">Double-click to reset</p>
+      </section>
+
+      <section class="control-section">
+        <h3>Expressions</h3>
+
+        <div class="button-grid">
+          <button class="action-button" data-expression="smile">Smile</button>
+          <button class="action-button" data-expression="angry">Angry</button>
+          <button class="action-button" data-expression="sad">Sad</button>
+          <button class="action-button" data-expression="surprised">
+            Surprised
+          </button>
+        </div>
+      </section>
+
+      <section class="control-section">
+        <h3>Motion</h3>
+
+        <div class="button-grid">
+          <button class="action-button" data-animation="scan">Scan</button>
+          <button class="action-button" data-animation="blink">
+            Auto blink
+          </button>
+        </div>
+      </section>
+
+      <section class="control-section">
+        <details class="advanced">
+          <summary class="section-heading"><h3>Advanced</h3></summary>
+          <div class="advanced-body" id="advancedBody"></div>
+        </details>
+      </section>
+
+      <section class="control-section">
+        <details class="advanced">
+          <summary class="section-heading"><h3>Controls</h3></summary>
+          <div class="advanced-body">
+            <dl class="controls-list">
+              <div>
+                <dt>Rotate</dt>
+                <dd>Drag</dd>
+              </div>
+              <div>
+                <dt>Pan</dt>
+                <dd>Right-drag</dd>
+              </div>
+              <div>
+                <dt>Zoom</dt>
+                <dd>Scroll</dd>
+              </div>
+              <div>
+                <dt>Face view</dt>
+                <dd>F</dd>
+              </div>
+            </dl>
+          </div>
+        </details>
+      </section>
+
+      <div class="panel-footer">
+        <button class="reset-button" id="resetButton">
+          <span>↺</span> Reset
+        </button>
+      </div>
+    </aside>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

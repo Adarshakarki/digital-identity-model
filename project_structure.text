@@ -1,0 +1,29 @@
+- index.html
+- package-lock.json
+- package.json
+- public
+  - materials
+    - mh_materials.json
+    - textures
+      - Beard_M_MuttonChops_CardsAtlas_Attribute.png
+      - Eyebrows_M_FlatThick_CardsAtlas_Attribute.png
+      - Hair_S_Casual_CardsAtlas_Attribute.png
+      - Mustache_S_Horseshoe_CardsAtlas_Attribute.png
+      - T_Eyelashes_S_Sparse_Coverage.png
+  - models
+    - bruce.glb
+- README.md
+- src
+  - animation.js
+  - character
+    - loadCharacter.js
+  - core
+    - camera.js
+    - renderer.js
+    - scene.js
+  - main.js
+  - ui
+    - controls.js
+  - vendor
+    - viewer.js
+- style.css
